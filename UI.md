@@ -30,3 +30,4 @@ Overall, the HUD elements in Pac-Man serve multiple functions, including providi
 
 
 **Sprite sheet of all the UI elements:**
+![Pacman](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160241512/bb33ae82-b409-403b-9173-bd507b380e24)
