@@ -12,6 +12,8 @@ Code/Design
 
 Toni Llovera @ToniLlovera 
 Code/Design
+![Imagen de WhatsApp 2024-03-10 a las 22 27 39_e1b19b72](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160216454/1fa47427-1bb1-4919-9a86-43740fd5f0d7)
+
 
 The index of sections (right bar does not count).
 
