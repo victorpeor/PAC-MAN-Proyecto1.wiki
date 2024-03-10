@@ -1,4 +1,4 @@
-Genre
+[General Analysis](Welcome page)Genre
 
 Pac-Man falls into the genre of maze chase arcade games. In this genre, players navigate a character through a maze, often collecting items or completing objectives while avoiding obstacles or enemies. Pac-Man's unique twist on the genre, with players controlling a character that eats dots and avoids ghosts, helped establish it as a classic and iconic title within the gaming industry.
 
