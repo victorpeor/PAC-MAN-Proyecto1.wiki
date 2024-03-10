@@ -6,8 +6,10 @@ Pac-Man is a classic arcade game developed by Namco and released in 1980. Player
 *Screenshot*
 
 Víctor Pérez Ortega @victorpeor
+Code/Design
 
 Toni Llovera @ToniLlovera 
+Code/Design
 
 The index of sections (right bar does not count).
 
