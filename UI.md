@@ -20,6 +20,7 @@ Every time we complete a level, we'll get moved into the next one, in which the 
 
 
 * Cutscene: After we die, we get to see the first Cutscene ever in the history of video games, in which Pac-Man is being pursued by a ghost.
+
 ![Cutscene](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160241512/d3fbe880-e5ab-47e6-8b2e-0dbc55b7c3f7)
 
 
