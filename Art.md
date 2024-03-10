@@ -17,13 +17,13 @@ The concept art for Pac-Man features sketches and illustrations that capture the
 **Sprites:**
 ![Pac-Man Sprites1](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160241512/91470af6-9e6c-4549-9d28-a64e517ba721)
 
-Tileset Analysis:
+**Tileset Analysis:**
 * Each level in Pac-Man utilizes a grid-based tileset, where the maze walls, pellets, power-ups, and other elements are represented by simple geometric shapes such as squares and rectangles.
 * The tileset typically includes maze walls, which form the pathways that Pac-Man navigates, as well as pellets that Pac-Man must collect to progress through the level.
 * Additionally, power-up tiles, such as power pellets or energizers, may be scattered throughout the maze, providing Pac-Man with temporary advantages over the ghosts.
 * The tileset design is straightforward and minimalist, reflecting the technological limitations of the time while prioritizing clarity and functionality for gameplay.
 
-Level Art Analysis:
+**Level Art Analysis:**
 * In Pac-Man (1980), while the levels themselves don't change dramatically in terms of art, each level does offer a distinct tileset and layout. Here's an analysis of the level art and tilesets:
 * Despite the simplicity of the tileset, each level in Pac-Man features unique arrangements of maze walls, creating distinct layouts and gameplay challenges.
 * Levels may vary in complexity, with some featuring more intricate maze designs with narrow pathways and dead ends, while others offer more open spaces and straightforward routes.
