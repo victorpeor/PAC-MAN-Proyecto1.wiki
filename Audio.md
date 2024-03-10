@@ -1,7 +1,10 @@
 **Music:**
 Here is each music track used in Pac-Man and a screenshot of the area where it plays in a .ogg format:
+
 1. Pac-Man Intro music: [Pac-Man_Beginnig.ogg](https://drive.google.com/file/d/1lejxp0HiPY5f5UcsF6a45O6bRG-vQTj2/view?usp=drive_link)
-![Pac-Man Start](https://drive.google.com/file/d/1pzmPUUuOPvhMEgSSg3aB-ruAWTRgdT1w/view?usp=drive_link)
+
+![Pac-Man Start](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160241512/2eed43e0-3eca-42c7-a882-dad21dba6325)
+
 
 2. Pac-Man Cutscene: [Pac-Man_CutScene](https://drive.google.com/file/d/1OO2VZOeYy7ke6EOk9fDw1xZQISaA4Ff1/view?usp=drive_link)
 ![Pac-Man Intermission Cutscene](https://drive.google.com/file/d/1UTxhehg-2lxvBmozX1ex5e2oZow9a6d1/view?usp=drive_link)
