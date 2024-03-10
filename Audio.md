@@ -7,7 +7,9 @@ Here is each music track used in Pac-Man and a screenshot of the area where it p
 
 
 2. Pac-Man Cutscene: [Pac-Man_CutScene](https://drive.google.com/file/d/1OO2VZOeYy7ke6EOk9fDw1xZQISaA4Ff1/view?usp=drive_link)
-![Pac-Man Intermission Cutscene](https://drive.google.com/file/d/1UTxhehg-2lxvBmozX1ex5e2oZow9a6d1/view?usp=drive_link)
+
+![314px-Pac-Man_-_A52_-_Intermission](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160241512/d475bbe6-57a9-4511-8da6-9bf2f731ffb0)
+
 
 **FX:**  Here's a list of the game's effects and the events that fire them in a .wav format.
 
