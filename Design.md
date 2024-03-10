@@ -119,6 +119,7 @@ In the original arcade version of Pac-Man released in 1980, the user controls we
 2. Button:
    - The arcade cabinet typically featured a single button, often labeled as "Start" or "Player 1."
    - Pressing the button starts the game, allowing players to begin navigating Pac-Man through the maze.
+![$_12](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160216454/20b0de79-eb5c-47f8-be66-21d57dd50e8e)
 
 
 
