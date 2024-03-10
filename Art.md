@@ -15,7 +15,7 @@ Pac-Man's game art mood can be described as a blend of whimsical and retro. The 
 The concept art for Pac-Man features sketches and illustrations that capture the game's whimsical atmosphere and retro charm. The concept artists experimented with different character designs, exploring various shapes and expressions to find the perfect balance between humor and tension. They also brainstormed ideas for the maze layouts, experimenting with different patterns and obstacles to create engaging gameplay challenges. The concept art showcases the evolution of Pac-Man's visual style, from early rough sketches to polished illustrations, highlighting the creative process behind one of gaming's most iconic characters.
 
 **Sprites:**
-![Pac-Man Sprites](https://drive.google.com/file/d/112Ah8p3rdYuB_2k3ZdoezjsXqWZpfP_S/view?usp=drive_link)
+![Pac-Man Sprites1](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160241512/91470af6-9e6c-4549-9d28-a64e517ba721)
 
 **Level Art Analisys:**
 In Pac-Man (1980), while the levels themselves don't change dramatically in terms of art, each level does offer a distinct tileset and layout. Here's an analysis of the level art and tilesets:
@@ -33,4 +33,5 @@ Level Art Analysis:
 * Some levels may introduce environmental obstacles or hazards, such as moving obstacles or warp tunnels, adding additional layers of complexity and strategy to gameplay.
 * While the basic structure of the maze remains consistent across levels, subtle variations in layout and design help to keep gameplay fresh and engaging as players progress through the game.
 
-**Tilesets:**![Level Tilesets](https://drive.google.com/file/d/1Lm19_Sbhrf0zeHCbsmDtNS5UiO5RdjrU/view?usp=drive_link)
+**Tilesets:**
+![Pac-Man_Level_Sprites](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160241512/8799d21f-2571-401e-aa45-b658df5840e8)
