@@ -14,7 +14,7 @@ Pac-Man Death → Whenever Pac-Man dies. [Pac-Man Death](https://drive.google.co
 
 Pac-Man Ghost siren 1 → After Pac-Man receives a power up and ghosts run away from him. [Pac-Man Ghost Siren](https://drive.google.com/file/d/1J8AadZCuOd9YFwmqNaaykrVk0paOKyLD/view?usp=drive_link)
 
-Pac-Man Ghost siren 2 → After Pac-Man receives a power up and ghosts run away from him but his power up is about to end.[Pac-Man Ghost Siren 2](https://drive.google.com/file/d/1Qrj5ek3Yze74ZVl1OKNoaMAvceurDoB3/view?usp=drive_link)
+Pac-Man Ghost siren 2 → After Pac-Man receives a power up and ghosts run away from him but his power up is about to end. [Pac-Man Ghost Siren 2](https://drive.google.com/file/d/1Qrj5ek3Yze74ZVl1OKNoaMAvceurDoB3/view?usp=drive_link)
 
 Pac-Man Ghost Eyes Back to Base → When Pac-Man eats a Ghost and its eyes have to go back to the Ghost base. [Pac-Man Ghost Back to Base](https://drive.google.com/file/d/1yjk5SrRcd0tmflXNsmOFdP1sm3jzcKfR/view?usp=drive_link)
 
