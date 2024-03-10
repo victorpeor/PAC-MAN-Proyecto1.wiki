@@ -1,5 +1,28 @@
 **Workflow of menus:**
 
+* Start And Main Menu: When a player enters the game, the first screen it can see is a screen with the option to select how many players that want to play).
+
+![Pac-Man First Screen](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160241512/4dcea544-c66c-435a-a9cc-8f6d33f15d8c)
+
+* Character Presentation: The second screen you can see is a character presentation, where we get to know the names of all Pac-Man enemies. After that we get to see the Main Menu again.
+
+![Pac-Man Characters](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160241512/d0fe8a01-d9e4-410c-a256-f1076f65c524)
+
+* First Level: After selecting the players, we get to see the first level:
+
+![Pac-man](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160241512/115f2372-1bcc-4f94-88c3-eaf086bb8484)
+
+Every time we complete a level, we'll get moved into the next one, in which the difficulty goes up, but the map remains the same.
+
+* Game Over: When we lose all our lives, we get to see this screen
+
+![Game_Over](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160241512/5daa959b-42ee-4a18-9d6b-8a11ac047373)
+
+
+* Cutscene: After we die, we get to see the first Cutscene ever in the history of video games, in which Pac-Man is being pursued by a ghost.
+![Cutscene](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160241512/d3fbe880-e5ab-47e6-8b2e-0dbc55b7c3f7)
+
+
 **HUD Analisys:**
 * Score Display:
 Located at the top of the screen, the score display shows the player's current score.
