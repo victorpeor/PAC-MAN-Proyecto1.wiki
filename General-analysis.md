@@ -4,23 +4,32 @@ Pac-Man falls into the genre of maze chase arcade games. In this genre, players 
 Similar Games:
 
 1. Mappy (Namco, 1983):  Players control Mappy, a police mouse, navigating through a mansion to collect stolen goods while avoiding cats.
+
 ![download](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160216454/a5dcf828-8ae2-4230-aac4-304eac1f2cf3)
+
 ![download](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160216454/d950be0c-e95b-482d-a37d-dc9c4dd5a022)
 
 2. Lady Bug (Universal Entertainment Corporation, 1981): Players control a ladybug in a maze, collecting hearts and avoiding enemies while manipulating gates to trap them.
+
 ![Cover_Lady_Bug](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160216454/02faca34-aea0-435a-a7a2-dd4d0acad4a3)
+
 ![download](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160216454/907ba837-0b97-4cc1-96e4-c580e6210442)
 
 3. Dig Dug (Namco, 1982):While not a traditional maze chase game, Dig Dug shares some similarities with Pac-Man in its arcade-style gameplay and maze-like levels where players dig through dirt to defeat enemies.
+
 ![download](https://github.com/victorpeor/PAC-MAN-Proyecto1/a
+
 ![download](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160216454/40549371-fe01-4053-bdec-9df41a796772)
-ssets/160216454/3644fd97-ae87-460e-b9db-6ac9d449184c)
+
 
 4. Mouse Trap (Exidy, 1981):Players control a mouse collecting food in a maze while avoiding cats. The game features elements like doors, which can be opened and closed to change the maze's layout.
+
 ![download](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160216454/10aef0a8-4525-49ab-84e4-fec2faba9350)
 
 5. Lock 'n' Chase (Data East, 1981):Players control a thief collecting coins in a maze while avoiding police officers. The game features doors that can be closed to block off areas or trap enemies.
+
 ![download](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160216454/75980c7e-f12f-4120-8ea3-83dd66b77817)
+
 ![download](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160216454/f2fa40b4-cd49-4ed8-a862-6d0de00bcd84)
 
 These games share the maze chase element with Pac-Man but offer unique twists and gameplay mechanics to differentiate themselves.
