@@ -1,4 +1,4 @@
-[Welcome page](Welcome page)Pac-Man: Namco, Arcade, 1980
+Pac-Man: Namco, Arcade, 1980
 =============================
 Short description
 -------------
@@ -36,9 +36,4 @@ Index
 3. 
 4. 
 5. 
-
-
-
-
-
 
