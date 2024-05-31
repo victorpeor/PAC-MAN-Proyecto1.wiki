@@ -31,7 +31,8 @@ Team members
 
 Index
 -------------
-
+1. https://github.com/victorpeor/PAC-MAN-Proyecto1.wiki.git
+2. 
 
 
 
