@@ -16,15 +16,16 @@ Photo
 
 Team members
 -------------
-Víctor Pérez Ortega @victorpeor
-Code/Design
-![Imagen de WhatsApp 2024-03-10 a las 23 06 45_84294fa0](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160216454/e35a9080-5dfd-4f72-8af7-cd48ea78a036)
-Toni Llovera
+**Víctor Pérez Ortega** 
 
+***Github**: @victorpeor
+*_Code/Design_
 
-Toni Llovera @ToniLlovera 
-Code/Design
-![Imagen de WhatsApp 2024-03-10 a las 22 27 39_e1b19b72](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160216454/1fa47427-1bb1-4919-9a86-43740fd5f0d7)
+**Toni Llovera** 
+
+***Github**: @ToniLlovera 
+*_Code/Design_
+
 
 
 Index:
