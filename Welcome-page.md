@@ -31,7 +31,7 @@ Team members
 
 Index
 -------------
-1.[Welcome Page] 
+1.[Welcome page](https://github.com/victorpeor/PAC-MAN-Proyecto1/wiki/Welcome-page) 
 
 2.[General Analysis]
 
@@ -42,5 +42,5 @@ Index
 5.[Audio]
 
 6.[Art]
-2.[General Analysis](https://github.com/arnaubonada/Xeics_repositori/wiki/General-Analysis)
+
 
