@@ -1,4 +1,4 @@
-Pac-Man: Namco, Arcade, 1980
+[Welcome page](https://github.com/victorpeor/PAC-MAN-Proyecto1.wiki.git)Pac-Man: Namco, Arcade, 1980
 =============================
 Short description
 -------------
