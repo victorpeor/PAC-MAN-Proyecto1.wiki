@@ -20,13 +20,13 @@ Team members(-)
 
 **Github**: @victorpeor
 
-*_Code/Design_
+_Code/Design_
 
 **Toni Llovera** 
 
 **Github**: @ToniLlovera 
 
-*_Code/Design_
+_Code/Design_
 
 
 
