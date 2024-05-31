@@ -18,12 +18,12 @@ Team members
 -------------
 **Víctor Pérez Ortega** 
 
-***Github**: @victorpeor
++**Github**: @victorpeor
 *_Code/Design_
 
 **Toni Llovera** 
 
-***Github**: @ToniLlovera 
++**Github**: @ToniLlovera 
 *_Code/Design_
 
 
