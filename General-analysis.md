@@ -17,7 +17,6 @@ Similar Games:
 
 3. Dig Dug (Namco, 1982):While not a traditional maze chase game, Dig Dug shares some similarities with Pac-Man in its arcade-style gameplay and maze-like levels where players dig through dirt to defeat enemies.
 
-![download](https://github.com/victorpeor/PAC-MAN-Proyecto1/a
 
 ![download](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160216454/40549371-fe01-4053-bdec-9df41a796772)
 
