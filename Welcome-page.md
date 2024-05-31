@@ -41,6 +41,5 @@ Index
 
 5.[Audio](https://github.com/victorpeor/PAC-MAN-Proyecto1/wiki/Audio)
 
-6.Art
-
+6.[Art](https://github.com/victorpeor/PAC-MAN-Proyecto1/wiki/Art)
 
