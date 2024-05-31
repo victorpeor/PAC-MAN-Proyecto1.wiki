@@ -35,7 +35,7 @@ Index
 
 2.[General Analysis](https://github.com/victorpeor/PAC-MAN-Proyecto1/wiki/General-analysis)
 
-3.Design
+3.[Design](https://github.com/victorpeor/PAC-MAN-Proyecto1/wiki/Design)
 
 4.UI
 
