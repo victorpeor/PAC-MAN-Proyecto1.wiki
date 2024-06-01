@@ -1,35 +1,67 @@
-**Mood Analisys:**
+## Mood Analisys
 
-* Nostalgic: Pac-Man evokes a sense of nostalgia for many players, transporting them back to the golden age of arcade gaming. The simple yet addictive gameplay mechanics and iconic characters stir up feelings of fond memories and simpler times.
+#### Overall Mood
 
-* Whimsical: The game's colorful and cartoonish art style contributes to a whimsical atmosphere. From the cheerful, round protagonist to the comically designed ghosts, Pac-Man feels lighthearted and playful.
+Pac-Man's mood is light-hearted, playful, and slightly whimsical. It blends elements of humor and suspense to create an engaging and entertaining experience for players of all ages.
 
-* Tense: Despite its lighthearted appearance, Pac-Man can also be quite tense. As players navigate through the maze-like levels, they must avoid the pursuing ghosts while simultaneously trying to collect pellets and power-ups. The increasing speed of the game and the relentless pursuit of the ghosts create a sense of urgency and tension.
+### Game Art Mood
 
-* Competitive: Pac-Man's high-score-driven gameplay fosters a competitive mood, encouraging players to outdo their previous performances and compete with friends for the top spot on the leaderboard. This competitive aspect adds an extra layer of excitement and motivation to the gaming experience.
+#### Art Style
+- **Cartoonish and Colorful**: The art style of Pac-Man is bright and cartoonish, designed to be visually appealing and accessible. The use of primary colors and simple shapes makes the game easy to understand and enjoyable to watch.
 
-* Game Art Mood:
-Pac-Man's game art mood can be described as a blend of whimsical and retro. The vibrant colors, exaggerated character designs, and simple geometric shapes give the game a distinct visual identity. The maze-like levels are filled with bright, contrasting colors, creating a visually stimulating environment. The characters, including Pac-Man himself and the colorful ghosts, are designed with a playful and cartoonish aesthetic, enhancing the game's whimsical mood.
+#### Characters
+- **Pac-Man**: The protagonist, Pac-Man, is a simple, circular yellow character with a large mouth. His design is meant to be friendly and non-threatening, embodying a playful and cheerful personality.
+- **Ghosts**: The four ghosts—Blinky (red), Pinky (pink), Inky (cyan), and Clyde (orange)—have distinct, colorful appearances. Their rounded shapes and expressive eyes give them a comical look, despite their role as antagonists. Each ghost's unique behavior and movement patterns add depth to their characters without making them intimidating.
 
-* Concept Art Description:
-The concept art for Pac-Man features sketches and illustrations that capture the game's whimsical atmosphere and retro charm. The concept artists experimented with different character designs, exploring various shapes and expressions to find the perfect balance between humor and tension. They also brainstormed ideas for the maze layouts, experimenting with different patterns and obstacles to create engaging gameplay challenges. The concept art showcases the evolution of Pac-Man's visual style, from early rough sketches to polished illustrations, highlighting the creative process behind one of gaming's most iconic characters.
+#### Environment
+- **Maze**: The maze is designed with clear, crisp lines and a simple blue color scheme. The uniformity of the maze's design helps keep the focus on the gameplay while the blue color provides a calming backdrop.
+- **Pellets and Power Pellets**: The small white pellets and larger, flashing power pellets are straightforward in design, ensuring they stand out against the blue maze. Their simplicity contributes to the overall whimsical feel of the game.
 
-**Sprites:**
+#### Concept Art
+- **Initial Designs**: Early concept art for Pac-Man featured the character as a simple yellow circle with a mouth, inspired by a pizza with a missing slice. This design choice was intended to be easily recognizable and universally appealing.
+- **Ghost Designs**: The ghosts were designed to be cute and slightly mischievous rather than scary. Their bright colors and expressive eyes contribute to the game's humorous tone. Initial sketches focused on making them distinct from each other while maintaining a cohesive look.
+
+### Humoristic Elements
+- **Character Animations**: Pac-Man’s eating animation, characterized by his mouth opening and closing, is playful and adds a humorous touch. The ghosts’ animations, especially when they turn blue and flee from Pac-Man, add to the light-hearted nature of the game.
+- **Gameplay Situations**: Moments when Pac-Man narrowly escapes a ghost or eats a power pellet and turns the tables on the ghosts create a sense of humor and excitement.
+
+### Sci-Fi Elements
+- **Abstract Setting**: The game takes place in an abstract maze, which, while not explicitly sci-fi, gives a surreal and otherworldly feel to the environment. The idea of navigating a maze while being chased by colorful ghosts adds a fantastical element to the game.
+
+## Sprites:
+
 ![Pac-Man Sprites1](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160241512/91470af6-9e6c-4549-9d28-a64e517ba721)
 
-**Tileset Analysis:**
-* Each level in Pac-Man utilizes a grid-based tileset, where the maze walls, pellets, power-ups, and other elements are represented by simple geometric shapes such as squares and rectangles.
-* The tileset typically includes maze walls, which form the pathways that Pac-Man navigates, as well as pellets that Pac-Man must collect to progress through the level.
-* Additionally, power-up tiles, such as power pellets or energizers, may be scattered throughout the maze, providing Pac-Man with temporary advantages over the ghosts.
-* The tileset design is straightforward and minimalist, reflecting the technological limitations of the time while prioritizing clarity and functionality for gameplay.
+## Level Art Analysis
 
-**Level Art Analysis:**
-* In Pac-Man (1980), while the levels themselves don't change dramatically in terms of art, each level does offer a distinct tileset and layout. Here's an analysis of the level art and tilesets:
-* Despite the simplicity of the tileset, each level in Pac-Man features unique arrangements of maze walls, creating distinct layouts and gameplay challenges.
-* Levels may vary in complexity, with some featuring more intricate maze designs with narrow pathways and dead ends, while others offer more open spaces and straightforward routes.
-* The color scheme of each level contributes to its visual identity, with bright and contrasting colors used to distinguish between maze walls, pellets, power-ups, and other elements.
-* Some levels may introduce environmental obstacles or hazards, such as moving obstacles or warp tunnels, adding additional layers of complexity and strategy to gameplay.
-* While the basic structure of the maze remains consistent across levels, subtle variations in layout and design help to keep gameplay fresh and engaging as players progress through the game.
+#### Level Variations:
+1. **Maze Layout**: While the overall structure of the maze remains consistent, minor variations in the arrangement of walls and pathways occur in each level. These variations add complexity and challenge to gameplay.
+2. **Pellet Distribution**: The placement of pellets throughout the maze differs in each level, requiring players to adapt their strategies accordingly.
+3. **Power Pellet Locations**: Although power pellets are typically found in the corners of the maze, their specific placement may vary slightly from level to level.
+4. **Enemy Spawn Points**: Ghosts start at designated points within the maze at the beginning of each level. The locations of these spawn points may change slightly in different levels.
 
-**Tilesets:**
+#### Design Principles:
+1. **Progressive Difficulty**: As players advance through the levels, maze layouts become more intricate and challenging, requiring quicker reflexes and strategic planning.
+2. **Visual Clarity**: Despite variations in maze layout, level art maintains visual clarity to ensure players can easily navigate the maze and identify important elements such as pellets and power pellets.
+3. **Consistent Theme**: While individual levels may have unique layouts, they maintain a consistent aesthetic in line with the game's overall art style and mood.
+4. **Balanced Gameplay**: Level art is designed to provide a balanced gameplay experience, offering a mix of challenge and reward to keep players engaged and motivated.
+
+### Maze Tileset Analysis:
+
+#### Tileset Components:
+1. **Maze Walls**: Thick, solid lines forming the boundaries of the maze. These prevent Pac-Man and the ghosts from passing through.
+2. **Paths**: Open areas where Pac-Man can freely move. These are typically narrower than the maze walls.
+3. **Pellets**: Small, circular dots scattered throughout the maze. Pac-Man must eat these to clear the level.
+4. **Power Pellets**: Larger, flashing dots located in the corners of the maze. Eating these temporarily turns ghosts blue and vulnerable.
+5. **Special Tiles**: These include the corners of the maze where the power pellets are located and any other unique features specific to certain levels.
+
+#### Design Principles:
+1. **Symmetry**: The maze layout is often symmetrical, with similar patterns repeated on both sides of the maze. This symmetry creates a sense of balance and fairness in gameplay.
+2. **Clear Pathways**: Paths are kept wide enough to allow Pac-Man and the ghosts to navigate without feeling cramped. This ensures smooth movement and avoids frustration for the player.
+3. **Strategic Placement of Pellets**: Pellets are strategically placed to guide Pac-Man's movement through the maze and provide a sense of progression as they are eaten.
+4. **Distinct Power Pellet Locations**: Power pellets are typically placed in the corners of the maze, making them easily identifiable and providing strategic points for Pac-Man to target.
+5. **Consistent Aesthetic**: The tileset maintains a consistent aesthetic throughout, with clean lines and simple shapes that contribute to the game's overall visual appeal and readability.
+
+### Tileset:
+
 ![Pac-Man_Level_Sprites](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160241512/8799d21f-2571-401e-aa45-b658df5840e8)
