@@ -2,7 +2,7 @@
 Pac-Man falls into the genre of maze chase arcade games. In this genre, players navigate a character through a maze, often collecting items or completing objectives while avoiding obstacles or enemies. Pac-Man's unique twist on the genre, with players controlling a character that eats dots and avoids ghosts, helped establish it as a classic and iconic title within the gaming industry.
 
 ## **Similar Games**
-### 1. _Mappy (Namco, 1983):_ 
+### [1. _Mappy (Namco, 1983):_](https://arcadeplanet.es/mappy-2)
 
 Players control Mappy, a police mouse, navigating through a mansion to collect stolen goods while avoiding cats.
 
