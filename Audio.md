@@ -11,17 +11,17 @@ Here is each music track used in Pac-Man and a screenshot of the area where it p
 
 _List:_
 
-Pac-Man Death → Whenever Pac-Man dies. [Pac-Man Death](https://drive.google.com/file/d/1DIUlSulP2wSV8BCLSqhn9ttC84iqO9Ty/view?usp=drive_link)
+Pac-Man Eats Dot → When Pac-Man eats a 10 point dot. [Pac-Man Eat Dot](https://drive.google.com/file/d/1BBkLfdSRR5O2PDMKBqWlhH9iz5Hgqq-t/view?usp=drive_link)
 
-Pac-Man Ghost siren 1 → After Pac-Man receives a power up and ghosts run away from him. [Pac-Man Ghost Siren](https://drive.google.com/file/d/1J8AadZCuOd9YFwmqNaaykrVk0paOKyLD/view?usp=drive_link)
+Pac-Man Death → Whenever Pac-Man dies. [Pac-Man Death](https://drive.google.com/file/d/1rFa2eSyIYMJnA0Sa6gLjwpLaeJcV46Xm/view?usp=drive_link)
 
-Pac-Man Kill Ghost→ When Pac-Man Eats a ghost. [Pac-Man Kill Ghost](https://drive.google.com/file/d/1MJscw_NvXEjkXT3ApBGeucGR7rPJk0n5/view?usp=drive_link)
+Pac-Man Ghost siren 1 → After Pac-Man receives a power up and ghosts run away from him. [Pac-Man Ghost Siren](https://drive.google.com/file/d/18nBeId-VCw5_IeDVDUYWZ-dS5kIjHkod/view?usp=drive_link)
 
-Pac-Man Power Up → When Pac-Man receives a power up making him able to eat the Ghosts. [Pac-Man Power Up](https://drive.google.com/file/d/1Zo752yHvSskd3H3JJ6Jh1LwviZmyQou0/view?usp=drive_link)
+Pac-Man Eat Ghost→ When Pac-Man Eats a ghost. [Pac-Man Eat Ghost](https://drive.google.com/file/d/17D3coQm4yvE2xlLldMyRl0xf4GIuPPEW/view?usp=drive_link)
 
-Pac-Man Waka-Waka → When Pac-Man moves to any direction. [Pac-Man Waka-Waka](https://drive.google.com/file/d/1rR0nMlWGvbRNCU34Anug04NInJ-nmUVO/view?usp=drive_link)
+Pac-Man Waka-Waka → When Pac-Man moves to any direction. [Pac-Man Waka-Waka](https://drive.google.com/file/d/1WElEMm9-sQ6-xLbu2yd-kafB1pBU-Ebc/view?usp=drive_link)
 
-Pac-Man Eat Fruit → When Pac-Man eats a fruit. [Pac-Man Eat Fruit](https://drive.google.com/file/d/16k0YMFwHyDckgn8f2YtZoQjWiAQoPei2/view?usp=drive_link)
+Pac-Man Eat Fruit → When Pac-Man eats a fruit. [Pac-Man Eat Fruit](https://drive.google.com/file/d/1Y_eW9g-KseCPmHW9VhChknwTIOoA0kid/view?usp=drive_link)
 
 
 
