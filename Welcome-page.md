@@ -24,7 +24,7 @@ Team members
 
 **Toni Llovera** 
 
-* **Github**: @ToniLlovera 
+* **Github**: [ToniLlovera](https://github.com/ToniLlovera)
 
 * _Code/Design_
 
