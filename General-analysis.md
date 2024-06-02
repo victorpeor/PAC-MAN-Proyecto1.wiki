@@ -18,7 +18,7 @@ Players control a ladybug in a maze, collecting hearts and avoiding enemies whil
 
 ![download](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160216454/907ba837-0b97-4cc1-96e4-c580e6210442)
 
-### 3. _Dig Dug (Namco, 1982):_
+### [3. _Dig Dug (Namco, 1982):](https://www.retrogames.cz/play_012-NES.php)
 
 While not a traditional maze chase game, Dig Dug shares some similarities with Pac-Man in its arcade-style gameplay and maze-like levels where players dig through dirt to defeat enemies.
 
