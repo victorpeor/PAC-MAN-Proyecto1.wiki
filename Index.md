@@ -1,6 +1,6 @@
 # Index
 
-1.[Welcome page](https://github.com/victorpeor/PAC-MAN-Proyecto1/wiki/Welcome-page) 
+1.[Home](https://github.com/victorpeor/PAC-MAN-Proyecto1/wiki) 
 
 2.[General Analysis](https://github.com/victorpeor/PAC-MAN-Proyecto1/wiki/General-analysis)
 
