@@ -2,7 +2,7 @@ Pac-Man: Namco, Arcade, 1980
 =============================
 Short description
 -------------
-Pac-Man is a classic arcade game developed by Namco and released in 1980. Players control a yellow, circular character navigating a maze, eating dots while avoiding colorful ghosts. The game's simple yet addictive gameplay and iconic characters have made it a timeless favorite in the gaming world.
+[Pac-Man](https://ca.wikipedia.org/wiki/Pac-Man) is a classic arcade game developed by Namco and released in 1980. Players control a yellow, circular character navigating a maze, eating dots while avoiding colorful ghosts. The game's simple yet addictive gameplay and iconic characters have made it a timeless favorite in the gaming world.
 
 
 ![MV5BMmViYjMzN2EtOTBjNy00MmI0LTk5ZTItM2MyNzEwNGIzZjdhXkEyXkFqcGdeQXVyMTg2NzgzMDE@ _V1_](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160216454/7cbf0869-9b14-4d70-9d41-3e5bf759b2d1)
