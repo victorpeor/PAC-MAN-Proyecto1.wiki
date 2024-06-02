@@ -1,4 +1,3 @@
-# Index
 
 1.[Home](https://github.com/victorpeor/PAC-MAN-Proyecto1/wiki) 
 
