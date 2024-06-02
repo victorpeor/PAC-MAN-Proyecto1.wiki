@@ -18,7 +18,7 @@ Team members
 -------------
 **Víctor Pérez Ortega** 
 
-* **Github**: @victorpeor
+* **Github**: [victorpeor](https://github.com/victorpeor/PAC-MAN-Proyecto1)
 
 * _Code/Design_
 
