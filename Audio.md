@@ -3,7 +3,7 @@ Here is each music track used in Pac-Man and a screenshot of the area where it p
 
 1. Pac-Man Intro music: [Pac-Man_Beginnig.wav](https://drive.google.com/drive/folders/1toDYUe6a41os28SeqA8tLpPZJTRhEEzm)
 
-![Pac-Man Menu](https://drive.google.com/file/d/1qOogyXO2kO3RLy70UwnGZAP-B6Qei6Qu/view?usp=drive_link)
+(![Pac-Man Menu](https://drive.google.com/file/d/1qOogyXO2kO3RLy70UwnGZAP-B6Qei6Qu/view?usp=drive_link))
 
 
 **FX:**  Here's a list of the game's effects and the events that fire them in a .wav format.
