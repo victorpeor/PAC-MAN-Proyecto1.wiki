@@ -30,7 +30,7 @@ Players control a mouse collecting food in a maze while avoiding cats. The game 
 
 ![download](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160216454/10aef0a8-4525-49ab-84e4-fec2faba9350)
 
-### 5. _Lock 'n' Chase (Data East, 1981):_
+### [5. _Lock 'n' Chase (Data East, 1981):_](https://www.arcade-museum.com/Videogame/lock-n-chase)
 
 Players control a thief collecting coins in a maze while avoiding police officers. The game features doors that can be closed to block off areas or trap enemies.
 
