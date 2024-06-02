@@ -10,7 +10,7 @@ Players control Mappy, a police mouse, navigating through a mansion to collect s
 
 ![download](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160216454/d950be0c-e95b-482d-a37d-dc9c4dd5a022)
 
-### 2. _Lady Bug (Universal Entertainment Corporation, 1981):_ 
+### [2. _Lady Bug (Universal Entertainment Corporation, 1981):_](https://www.igdb.com/games/lady-bug)
 
 Players control a ladybug in a maze, collecting hearts and avoiding enemies while manipulating gates to trap them.
 
