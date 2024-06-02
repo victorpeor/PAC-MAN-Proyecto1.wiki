@@ -24,7 +24,7 @@ While not a traditional maze chase game, Dig Dug shares some similarities with P
 
 ![download](https://github.com/victorpeor/PAC-MAN-Proyecto1/assets/160216454/40549371-fe01-4053-bdec-9df41a796772)
 
-### 4. _Mouse Trap (Exidy, 1981):_
+### [4. _Mouse Trap (Exidy, 1981):_](https://archive.org/details/arcade_mtrap)
 
 Players control a mouse collecting food in a maze while avoiding cats. The game features elements like doors, which can be opened and closed to change the maze's layout.
 
